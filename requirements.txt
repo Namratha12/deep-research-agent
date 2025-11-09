@@ -1,0 +1,14 @@
+# Core
+gradio>=4.0.0
+python-dotenv>=1.0.0
+openai>=1.0.0
+
+# Search
+serpapi>=0.1.5
+
+# HTTP and async utilities
+requests>=2.31.0
+aiohttp>=3.9.0
+
+# Markdown formatting (optional but useful for report rendering)
+markdownify>=0.11.6
